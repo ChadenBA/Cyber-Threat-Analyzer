@@ -114,6 +114,10 @@ graph TD;
 
 ## 🧪 Démo & Scénario de Test
 
+### 🎥 Vidéo de Démonstration
+[![Demo Video](assets/Screenshot%20from%202025-12-19%2023-42-52.png)](https://drive.google.com/file/d/1PNKQVYEJkZ7IlrQRe7zTGOrfVA7HWzHV/view?usp=sharing)
+> *Cliquez sur l'image ci-dessus pour voir la vidéo de démonstration (Simulation).*
+
 ### 1. Dashboard Interactif (Streamlit)
 Pour tester les capacités de **Data Mining** :
 1.  Allez dans l'onglet **"🔍 Deep Data Exploration"**.
@@ -132,6 +136,12 @@ Pour tester les capacités de **Data Mining** :
 
 ## ♾️ MLOps Pipeline (MLflow)
 Ce projet intègre un pipeline automatisé pour le suivi des expériences.
+
+![MLflow UI](assets/Screenshot%20from%202025-12-19%2023-11-36.png)
+![MLflow UI](assets/Screenshot%20from%202025-12-19%2023-11-43.png)
+![MLflow UI](assets/Screenshot%20from%202025-12-19%2023-12-21.png)
+
+
 
 ### 1. Lancer le Pipeline
 Exécutez le script suivant pour entraîner le modèle et logger les métriques :
@@ -157,7 +167,16 @@ Pour une analyse approfondie des modèles :
 ```bash
 mlflow ui
 ```
-Accédez à `http://localhost:5000` pour voir l'historique des entraînements.
+Accédez à `http://localhost:5000`.
+
+---
+
+## 🌐 Déploiement
+
+L'application est déployée sur render.com
+**URL de Production** : `https://cyber-threat-analyzer.onrender.com/` 
+
+---
 
 ---
 
