@@ -1,0 +1,131 @@
+
+# 🛡️ Cyber Threat Analyzer
+
+> **Système de Détection d'Intrusion Réseau Nouvelle Génération**
+> *Propulsé par le Data Mining & le Machine Learning*
+
+---
+
+## 📌 Description du Projet
+
+Le **Cyber Threat Analyzer** est une application web de cybersécurité avancée conçue pour détecter, analyser et classifier les attaques réseaux en temps réel. En exploitant des algorithmes puissants de **Data Mining**, ce projet permet de distinguer le trafic normal des comportements malveillants, offrant une visualisation claire et des insights exploitables pour les analystes de sécurité.
+
+Ce projet utilise le dataset de référence **NSL-KDD** pour entraîner des modèles capables d'identifier des menaces complexes telles que :
+*   **DoS (Denial of Service)** : Attaques par déni de service.
+*   **Probe** : Surveillance et scan de ports.
+*   **U2R (User to Root)** : Élévation de privilèges illégale.
+*   **R2L (Remote to Local)** : Accès distant non autorisé.
+
+---
+
+## 🚀 Fonctionnalités Clés
+
+### 🎨 Interface Premium (UI/UX)
+*   **Design Glassmorphism** : Une interface moderne, sombre et épurée avec des effets néons.
+*   **Visualisation Interactive** : Graphiques dynamiques avec Plotly (Zoom, Survol, Filtres).
+*   **Dashboard Temps Réel** : Simulation de monitoring réseau.
+
+### 🧠 Algorithmes de Data Mining
+
+#### 1. Apprentissage Non-Supervisé (Détection d'Anomalies)
+*   **Isolation Forest** : Détecte les attaques "Zero-day" (inconnues) en isolant les outliers.
+*   **K-Means Clustering** : Regroupe le trafic similaire pour identifier des modèles comportementaux.
+*   **Association Rule Mining (Apriori)** : Découvre des règles cachées (ex: *"Si le protocole est TCP et le flag est SF, alors..."*).
+
+#### 2. Apprentissage Supervisé (Classification)
+*   **Random Forest** : Modèle d'ensemble robuste pour une classification précise des attaques (+98% d'exactitude).
+*   **Decision Tree** : Arbre de décision pour des règles de classification interprétables.
+*   **Feature Importance** : Analyse quelles caractéristiques (bytes, flags, duration) sont les plus critiques.
+
+#### 3. Visualisation Avancée
+*   **t-SNE & PCA** : Réduction de dimensionnalité pour visualiser des données complexes en 2D.
+
+---
+
+## 🛠️ Installation
+
+### Prérequis
+*   **Python 3.8+**
+*   **pip** (Gestionnaire de paquets Python)
+
+### 1. Cloner le Projet
+```bash
+git clone https://github.com/votre-username/Cyber-Threat-Analyzer.git
+cd Cyber-Threat-Analyzer
+```
+
+### 2. Installer les Dépendances
+Installez toutes les librairies nécessaires via le fichier `requirements.txt` :
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Lancer l'Application
+Démarrez le serveur Streamlit :
+```bash
+streamlit run app/dashboard.py
+```
+
+L'application s'ouvrira automatiquement dans votre navigateur à l'adresse : `http://localhost:8501`.
+
+---
+
+## 📂 Structure du Projet
+
+```mermaid
+graph TD;
+    root[Cyber-Threat-Analyzer]
+    app[app/]
+    data[data/]
+    src[src/]
+    
+    root --> app
+    root --> data
+    root --> src
+    root --> req[requirements.txt]
+    root --> readme[README.md]
+    
+    app --> dash[dashboard.py : Interface Principale]
+    
+    data --> train[KDDTrain+.txt : Dataset]
+    
+    src --> pre[preprocess.py : Nettoyage Données]
+    src --> iso[isolation_forest.py : Anomalies]
+    src --> km[kmeans.py : Clustering]
+    src --> dt[decision_tree.py : Classification]
+    src --> rf[random_forest.py : Classification Avancée]
+    src --> min[mining.py : Règles d'Association]
+    src --> viz[tsne.py / pca.py : Visualisation]
+```
+
+---
+
+## 📖 Guide d'Utilisation
+
+1.  **🏠 Home** : Vue d'ensemble et état du système.
+2.  **🔍 Deep Data Exploration** : 
+    *   *Dataset Overview* : Explorez les données brutes et les statistiques.
+    *   *Visualization Lab* : Projetez les données en 2D avec t-SNE ou PCA.
+    *   *Mining* : Générez des règles d'association avec l'algorithme Apriori.
+3.  **🧠 Unsupervised Learning** : Lancez la détection d'anomalies (Isolation Forest) ou le clustering (K-Means) sans utiliser les étiquettes.
+4.  **🤖 Supervised Learning** : Entraînez et testez les modèles de classification. Visualisez la Matrice de Confusion et l'Importance des Features.
+
+---
+
+## 📦 Dépendances Principales
+
+*   `streamlit` : Framework Web
+*   `pandas` : Manipulation de données
+*   `scikit-learn` : Algorithmes ML (Isolation Forest, PCA, etc.)
+*   `plotly` : Graphiques interactifs
+*   `mlxtend` : Data Mining (Apriori)
+*   `streamlit-lottie` : Animations
+
+---
+
+## 👨‍💻 Auteur
+
+Développé dans le cadre d'un projet académique de Data Mining (2025).
+
+---
+*Stay Safe, Stay Secure.* 🔐
