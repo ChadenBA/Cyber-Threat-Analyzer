@@ -1,0 +1,22 @@
+artifact_path: /home/chaden/Cyber-Threat-Analyzer/mlruns/1/models/m-962a07b2be4c47d1b5ac036fa99eeccc/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.12
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.7.0
+model_id: m-962a07b2be4c47d1b5ac036fa99eeccc
+model_size_bytes: 18942607
+model_uuid: m-962a07b2be4c47d1b5ac036fa99eeccc
+prompts: null
+run_id: f36e5fc34e574b5e91d0d3725b2fa452
+utc_time_created: '2025-12-19 22:09:42.817844'

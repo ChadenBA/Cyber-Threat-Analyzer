@@ -112,7 +112,57 @@ graph TD;
 
 ---
 
+## 🧪 Démo & Scénario de Test
+
+### 1. Dashboard Interactif (Streamlit)
+Pour tester les capacités de **Data Mining** :
+1.  Allez dans l'onglet **"🔍 Deep Data Exploration"**.
+2.  Sous-onglet **"🔗 Association Rules"**.
+3.  Réglez *Min Support* sur `0.05` et *Min Confidence* sur `0.8`.
+4.  Cliquez sur **"Mine Rules"**.
+    *   👉 *Résultat* : Le système affichera des règles logiques découvertes (ex: *Si Flag=SF et Service=HTTP → Trafic Normal*).
+
+### 2. Visualisation (t-SNE)
+1.  Sous-onglet **"📉 Dimensionality Reduction"**.
+2.  Choisissez **"t-SNE (Detailed)"**.
+3.  Cliquez sur **"Project Data"**.
+    *   👉 *Résultat* : Une projection 2D montrant la séparation nette entre le trafic Normal (Cyan) et les Attaques (Rose/Violet).
+
+---
+
+## ♾️ MLOps Pipeline (MLflow)
+Ce projet intègre un pipeline automatisé pour le suivi des expériences.
+
+### 1. Lancer le Pipeline
+Exécutez le script suivant pour entraîner le modèle et logger les métriques :
+```bash
+python3 src/pipeline.py
+```
+
+**Exemple de sortie console :**
+```text
+🚀 Starting Run: 8ab2...
+📂 Loading Data...
+⚙️  Preprocessing...
+🧠 Training Random Forest (n_est=50)...
+📉 Evaluating...
+   Accuracy: 0.9945
+   F1-Score: 0.9942
+📝 Logging to MLflow...
+✅ Pipeline Completed Successfully.
+```
+
+### 2. Dashboard MLflow
+Pour une analyse approfondie des modèles :
+```bash
+mlflow ui
+```
+Accédez à `http://localhost:5000` pour voir l'historique des entraînements.
+
+---
+
 ## 📦 Dépendances Principales
+
 
 *   `streamlit` : Framework Web
 *   `pandas` : Manipulation de données
@@ -125,7 +175,7 @@ graph TD;
 
 ## 👨‍💻 Auteur
 
-Développé dans le cadre d'un projet académique de Data Mining (2025).
+Développé par Chaden ben ammar.
 
 ---
 *Stay Safe, Stay Secure.* 🔐
